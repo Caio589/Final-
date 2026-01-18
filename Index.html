@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Delícias Geladas</h1>
+        <p>Monte seu Açaí</p>
+    </header>
+
+    <section class="card">
+        <h2>Escolha o tamanho</h2>
+        <select id="tamanho">
+            <option value="17">Açaí 500ml — R$17</option>
+            <option value="15">Açaí 400ml — R$15</option>
+            <option value="13">Açaí 300ml — R$13</option>
+        </select>
+    </section>
+
+    <section class="card">
+        <h2>Adicionais grátis</h2>
+        <label><input type="checkbox" value="Paçoca"> Paçoca</label>
+        <label><input type="checkbox" value="Granola"> Granola</label>
+        <label><input type="checkbox" value="Ninho"> Leite Ninho</label>
+    </section>
+
+    <section class="card">
+        <h2>Adicionais pagos (+R$2)</h2>
+        <label><input type="checkbox" value="Nutella"> Nutella</label>
+        <label><input type="checkbox" value="Oreo"> Oreo</label>
+        <label><input type="checkbox" value="KitKat"> KitKat</label>
+    </section>
+
+    <button onclick="finalizar()">Finalizar Pedido</button>
+
+    <div id="resultado"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
